@@ -6,5 +6,6 @@ Es la primera vez que nos adentramos en este mundo, nunca antes habíamos hecho 
 Para no meternos de golpe ya con el desarrollo de las piezas de nuestro SpiderBot hemos decidido comenzar diseñando los principales componentes hardware que tendrá nuestro robot (Ultrasonidos, servomotores... etc). De esta manera podremos practicar y además luego nos servirán para completar nuestro diseño 3D.
 
 **ULTRASONIDO HC-SR04**
+
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/HC-SR04_3D1.png)
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/HC-SR04_3D1.png)
