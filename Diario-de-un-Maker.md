@@ -9,3 +9,9 @@ Para no meternos de golpe ya con el desarrollo de las piezas de nuestro **Spider
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/HC-SR04_3D1.png)
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/HC-SR04_3D2.png)
+
+**MICRO-SERVO-SG90**
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/micro-servo-sg90.png)
+
+Las medidas exactas para el modelado perfecto del micro-servo-sg90 se han sacado a través de este [**_enlace_**](https://www.zonahobby.es/inicio/29-micro-servo-towerpro-sg90-analogico.html)
