@@ -1,7 +1,7 @@
 ¡Hola! Bienvenido a **Diario de un Maker**. Aquí encontrarás una especie de diario personal en el que documentaremos toda nuestra aventura desarrollando a **SpiderBot**. Podrás leer tanto los logros como los problemas que nos vayan surgiendo por el camino. ¡Disfruta de esta experiencia!.
 
 ## Capítulo 1. Nuestros primeros pasos en el diseño 3D.
-Es la primera vez que nos adentramos en este mundo, nunca antes habíamos hecho diseños en 3D. Nosotros estamos aprendiendo a diseñar en [FreeCad](https://www.freecadweb.org/) gracias a la siguiente [documentación](https://github.com/myTeachingURJC/Mecatronica/wiki/L3:-Dise%C3%B1o-3D.-FreeCAD) proporcionada por [Obijuan](https://github.com/Obijuan).
+Es la primera vez que nos adentramos en este mundo, nunca antes habíamos hecho diseños en 3D. Nosotros estamos aprendiendo a diseñar en [FreeCAD](https://www.freecadweb.org/) gracias a la siguiente [documentación](https://github.com/myTeachingURJC/Mecatronica/wiki/L3:-Dise%C3%B1o-3D.-FreeCAD) proporcionada por [Obijuan](https://github.com/Obijuan).
 
 Para no meternos de golpe ya con el desarrollo de las piezas de nuestro **SpiderBot** hemos decidido comenzar diseñando los principales componentes hardware que tendrá nuestro robot (Ultrasonidos, servomotores... etc). De esta manera podremos practicar y además luego nos servirán para completar nuestro diseño 3D.
 
@@ -16,18 +16,37 @@ Para no meternos de golpe ya con el desarrollo de las piezas de nuestro **Spider
 
 Las medidas exactas para el modelado perfecto del micro-servo-sg90 se han sacado a través de este [**_enlace_**](https://www.zonahobby.es/inicio/29-micro-servo-towerpro-sg90-analogico.html)
 
-## Capítulo 2. Diseño 3d de los componenetes de Spiderbot
-Una vez conseguido la toma de contacto con Freecad, damos un salto y empezamos a diseñar los primeros modelos de los componentes de nuestro Robot.  
-Nos aparece 2 objetivos:
-1. Diseño de patas.
-2. Diseño de la base.
+## Capítulo 2. Diseño 3d de las patas de SpiderBot
+Una vez conseguido la toma de contacto con FreeCAD, damos un salto y empezamos a diseñar los primeros modelos de los componentes de nuestro Robot (las patas).
 
-**DISEÑO DE UNA PATA**
+Nuestra idea es que las piernas estén compuestas por tres piezas. En primer lugar estaría la cadera, después la rodilla y por último el pie de apoyo.
 
-* **Apoyo de la pata**  
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-sketch.png)  
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo.png)  
+**PIE DE APOYO**
 
-* **Apoyo de la pata con microservo-sg90** (visualización de prueba)  
+Decidimos comenzar diseñando el pie nombrado anteriormente utilizando el banco de trabajo Sketcher de FreeCAD.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-sketch.png)
+
+Una vez hecho el boceto en 2D lo extruimos con la herramienta Extrude del banco de trabajo Part y de esta manera conseguimos sin ningún problema la pieza que queríamos.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo.png)
+
+Para completar un poco más el diseño y comprobar que todas las medidas eran correctas decidimos acoplar el servomotor que anteriormente habíamos diseñado en 3D.
+
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-con-microservo-sg90-vista1.png)  
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-con-microservo-sg90-vista2.png)
+
+**RODILLA**
+
+Nuestro siguiente objetivo fue diseñar la rodilla de la pata. Al igual que con la pieza anterior, diseñamos esta usando el banco de trabajo Sketcher obteniendo una primera versión de lo que teníamos en mente. En este caso la simetría jugaba a nuestro favor así que sólo diseñamos la mitad de la pieza.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-rodilla-sketch.png)
+
+Una vez hecho el boceto lo que hicimos es extruirla al igual que en el caso anterior y utilizamos la herramienta de espejo del banco Part para crear la otra mitad de la pieza de forma simétrica.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-rodilla-fail.png)
+
+Ahora queríamos redondear los bordes en el plano ZY (además de añadirle unos agujeros) y aquí comenzaron nuestros problemas... Nos dimos cuenta de que para crear Sketches en distintos planos necesitábamos haber creado el Sketch en el banco de trabajo Part Desing, por lo tanto nos tocó volver a repetir de nuevo el diseño de la pieza en dicho banco.
+
+CONTINUARÁ...
+
