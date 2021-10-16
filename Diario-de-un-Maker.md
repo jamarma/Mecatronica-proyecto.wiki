@@ -15,3 +15,19 @@ Para no meternos de golpe ya con el desarrollo de las piezas de nuestro **Spider
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/micro-servo-sg90.png)
 
 Las medidas exactas para el modelado perfecto del micro-servo-sg90 se han sacado a través de este [**_enlace_**](https://www.zonahobby.es/inicio/29-micro-servo-towerpro-sg90-analogico.html)
+
+## Capítulo 2. Diseño 3d de los componenetes de Spiderbot
+Una vez conseguido la toma de contacto con Freecad, damos un salto y empezamos a diseñar los primeros modelos de los componentes de nuestro Robot.  
+Nos aparece 2 objetivos:
+1. Diseño de patas.
+2. Diseño de la base.
+
+**DISEÑO DE UNA PATA**
+
+* **Apoyo de la pata**  
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-sketch.png)  
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo.png)  
+
+* **Apoyo de la pata con microservo-sg90** (visualización de prueba)  
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-con-microservo-sg90-vista1.png)  
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-con-microservo-sg90-vista2.png)
