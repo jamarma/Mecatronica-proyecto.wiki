@@ -1,3 +1,5 @@
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/portada.png)
+
 ¡Hola! Bienvenido a **Diario de un Maker**. Aquí encontrarás una especie de diario personal en el que documentaremos toda nuestra aventura desarrollando a **SpiderBot**. Podrás leer tanto los logros como los problemas que nos vayan surgiendo por el camino. ¡Disfruta de esta experiencia!.
 
 ## Capítulo 1. Nuestros primeros pasos en el diseño 3D.
@@ -7,8 +9,7 @@ Para no meternos de golpe ya con el desarrollo de las piezas de nuestro **Spider
 
 **ULTRASONIDO HC-SR04**
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/HC-SR04_3D1.png)
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/HC-SR04_3D2.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/HC-SR04_3D.png)
 
 **MICRO-SERVO-SG90**
 
