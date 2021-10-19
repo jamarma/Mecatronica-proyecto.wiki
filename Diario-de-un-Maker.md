@@ -28,14 +28,9 @@ Decidimos comenzar diseñando el pie nombrado anteriormente utilizando el banco 
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-sketch.png)
 
-Una vez hecho el boceto en 2D lo extruimos con la herramienta Extrude del banco de trabajo Part y de esta manera conseguimos sin ningún problema la pieza que queríamos.
+Una vez hecho el boceto en 2D lo extruimos con la herramienta Extrude del banco de trabajo Part y de esta manera conseguimos sin ningún problema la pieza que queríamos. Para completar un poco más el diseño y comprobar que todas las medidas eran correctas decidimos acoplar el servomotor que anteriormente habíamos diseñado en 3D.
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo.png)
-
-Para completar un poco más el diseño y comprobar que todas las medidas eran correctas decidimos acoplar el servomotor que anteriormente habíamos diseñado en 3D.
-
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-con-microservo-sg90-vista1.png)  
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-con-microservo-sg90-vista2.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-vista.png)  
 
 **RODILLA**
 
