@@ -10,4 +10,8 @@ En esta **wiki** colgaremos toda la memoria relacionada con el proyecto.
 
 ¡Será emocionante! porque empezaremos desde lo más básico como puede ser el diseño de **croquis**, **piezas** e **impresión 3D**, hasta terminar implantando **inteligencia** en nuestro **hardware**. No será una tarea fácil, nos equivocaremos, caeremos, pero siempre tendremos ganas de levantarnos de nuevo. Ese es el espíritu del proyecto. Y es un placer poder compartir esta experiencia con ustedes.
 
-Sin más dilación, ¡**_Comencemos_**!
+## Contenidos
+* **Diario de un Maker:** diario personal en el que se narra nuestra aventura completa desarrollando a SpiderBot.
+* **Diseño e impresión 3D:** documentación de todas las piezas 3D que contiene SpiderBot.
+* **Diseño hardware:** documentación de todos los componentes hardware que contiene SpiderBot.
+* **Diseño sofware:** documentación de la arquitectura software completa y todo el prodecimiento llevado a cabo para programar a SpiderBot.
