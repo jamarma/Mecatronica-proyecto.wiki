@@ -36,7 +36,7 @@ Una vez hecho el boceto en 2D lo extruimos con la herramienta Extrude del banco 
 
 Nuestro siguiente objetivo fue diseñar la rodilla de la pata. Al igual que con la pieza anterior, diseñamos esta usando el banco de trabajo Sketcher obteniendo una primera versión de lo que teníamos en mente. En este caso la simetría jugaba a nuestro favor así que sólo diseñamos la mitad de la pieza.
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-rodilla-sketch.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-rodilla-sketch_b.png)
 
 Una vez hecho el boceto lo que hicimos es extruirla al igual que en el caso anterior y utilizamos la herramienta de espejo del banco Part para crear la otra mitad de la pieza de forma simétrica.
 
