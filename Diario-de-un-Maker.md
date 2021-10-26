@@ -32,6 +32,9 @@ Una vez hecho el boceto en 2D lo extruimos con la herramienta Extrude del banco 
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo-vista.png)  
 
+El siguiente paso fue realizar algunas modificaciones a la pata como por ejemplo, redondear bordes, o insertar un pico. Como tendremos que acoplar el servo a la pata y conectarla a la siguiente pieza (**rodilla**), necesitaremos crear un soporte que permita el giro sobre el eje del micro-servo.
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo.gif)  
+
 **RODILLA**
 
 Nuestro siguiente objetivo fue diseñar la rodilla de la pata. Al igual que con la pieza anterior, diseñamos esta usando el banco de trabajo Sketcher obteniendo una primera versión de lo que teníamos en mente. En este caso la simetría jugaba a nuestro favor así que sólo diseñamos la mitad de la pieza.
