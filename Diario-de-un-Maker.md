@@ -7,11 +7,11 @@ Es la primera vez que nos adentramos en este mundo, nunca antes habíamos hecho 
 
 Para no meternos de golpe ya con el desarrollo de las piezas de nuestro **SpiderBot** hemos decidido comenzar diseñando los principales componentes hardware que tendrá nuestro robot (Ultrasonidos, servomotores... etc). De esta manera podremos practicar y además luego nos servirán para completar nuestro diseño 3D.
 
-**ULTRASONIDO HC-SR04**
+### ULTRASONIDO HC-SR04
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/HC-SR04_3D.png)
 
-**MICRO-SERVO-SG90**
+### MICRO-SERVO-SG90
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_1/micro-servo-sg90.png)
 
@@ -22,7 +22,7 @@ Una vez conseguido la toma de contacto con FreeCAD, damos un salto y empezamos a
 
 Nuestra idea es que las piernas estén compuestas por tres piezas. En primer lugar estaría la cadera, después la rodilla y por último el pie de apoyo.
 
-**PIE DE APOYO**
+### PIE DE APOYO
 
 Decidimos comenzar diseñando el pie nombrado anteriormente utilizando el banco de trabajo Sketcher de FreeCAD.
 
@@ -35,7 +35,7 @@ Una vez hecho el boceto en 2D lo extruimos con la herramienta Extrude del banco 
 El siguiente paso fue realizar algunas modificaciones a la pata como por ejemplo, redondear bordes, o insertar un pico. Como tendremos que acoplar el servo a la pata y conectarla a la siguiente pieza (**rodilla**), necesitaremos crear un soporte que permita el giro sobre el eje del micro-servo.
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-apoyo.gif)  
 
-**RODILLA**
+### RODILLA
 
 Nuestro siguiente objetivo fue diseñar la rodilla de la pata. Al igual que con la pieza anterior, diseñamos esta usando el banco de trabajo Sketcher obteniendo una primera versión de lo que teníamos en mente. En este caso la simetría jugaba a nuestro favor así que sólo diseñamos la mitad de la pieza.
 
@@ -48,4 +48,17 @@ Una vez hecho el boceto lo que hicimos es extruirla al igual que en el caso ante
 Ahora queríamos redondear los bordes en el plano ZY (además de añadirle unos agujeros) y aquí comenzaron nuestros problemas... Nos dimos cuenta de que para crear Sketches en distintos planos necesitábamos haber creado el Sketch en el banco de trabajo Part Desing, por lo tanto nos tocó volver a repetir de nuevo el diseño de la pieza en dicho banco.
 
 CONTINUARÁ...
+
+### PATA COXA
+La Coxa es la parte de la pata de un insecto, por el cual esta se une al tórax. Es decir, para nuestra araña sera la pieza que pueda unir una pata con la base además de permitirle rotación sobre el eje Z. Nuestro diseño quedó de la siguiente manera:
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-coxa-vista.png)
+
+### UNIÓN-ARTICULACIÓN
+Esta pieza es clave para permitir movilidad entre articulaciones, se coloca debajo del motor provocando que la pieza comprometida gire en torno a su eje.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/union-articulacion-vista.png)
+
+
+
 
