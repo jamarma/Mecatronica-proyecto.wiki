@@ -8,7 +8,7 @@ Somos [**Javier Martinez**](https://github.com/jmrtzma) y [**Carlos Caminero**](
 
 En esta **wiki** colgaremos toda la memoria relacionada con el proyecto.
 
-¡Será emocionante! porque empezaremos desde lo más básico como puede ser el diseño de **croquis**, **piezas** e **impresión 3D**, hasta terminar implantando **inteligencia** en nuestro **hardware**. No será una tarea fácil, nos equivocaremos, caeremos, pero siempre tendremos ganas de levantarnos de nuevo. Ese es el espíritu del proyecto. Y es un placer poder compartir esta experiencia con ustedes.
+Empezaremos desde lo más básico como puede ser el diseño de **croquis**, **piezas** e **impresión 3D**, hasta terminar implantando **inteligencia** en nuestro **hardware**. Es un placer poder compartir esta experiencia con todos vosotros.
 
 ## Contenidos
 * **Diario de un Maker:** diario personal en el que se narra nuestra aventura completa desarrollando a SpiderBot.
