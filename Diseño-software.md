@@ -18,3 +18,14 @@ Si hacemos doble click en el bloque veremos más detalladamente su **funcionamie
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/inspeccion-bloque-servo-sg90.png)
 
+### Ejemplo
+Para ello, nos crearemos un miniprograma en **Icestudio**. Queremos que el servo se mueva 90 grados cuando pulsemos el botón _sw1_ y vuelva a su posición inicial cuando lo soltemos. Entonces para saber cuantos microsegundos de ancho de pulso necesitamos usaremos una regla de 3 para el rango [500-2350] microsegundos siendo [0-180] sus grados alcanzables en los extremos. Con un ángulo de 90, es fácil, hay que determinar la mitad del rango [500-2350], es decir 1425.
+El programa en icestudio quedaría así:  
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/movimiento-micro-servo-sg-90.png)
+
+El resultado sobre la FPGA sería el siguiente:
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/video-micro-servo-sg90.gif)
+
+Sencillo, ¿verdad?. Esta es la técnica que hemos usado para mover los 12 servos de los que consta nuestra araña robótica. A continuación mostraremos como realizar movimientos de patas secuencial.
