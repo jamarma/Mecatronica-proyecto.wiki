@@ -37,3 +37,12 @@ El enfoque es parecido a una **Máquina de Estados**. Empezamos en el primer est
 ¿Cómo aplicamos los **timers**? Afortunadamente, la **Colección Jedi** nos proporciona varios bloques dedicados a Timers que nos abstraen de la complejidad interna (uso de hercios, reloj del sistema, etc). El bloque Timer que hemos usado para nuestro robot ha sido **timer-msec**. Para usarla, cargue la colleción Jedi si no la tiene y sobre el menú acceda a **Varios-2**->**Timers**->**timer-msec**
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/herramienta-timer-msec.gif)
+
+### Ejemplo
+Encendido secuencial de Leds (bucle while) - TODO
+
+## Movimiento de patas
+TODO
+
+## Música
+TODO
