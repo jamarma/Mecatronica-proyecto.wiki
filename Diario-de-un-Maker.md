@@ -59,6 +59,13 @@ Esta pieza es clave para permitir movilidad entre articulaciones, se coloca deba
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/union-articulacion-vista.png)
 
+## Capítulo 3. Diseño 3D de la base arácnida
+La idea era crear una estructura de 2 piezas que se pudieran encajar sin necesidad de tornillos y tuviera soporte para la FPGA. Le hicimos huecos en la pieza de arriba con la intención de hacer pasar por ahí los cables de los servos para mejorar la estética del robot. La **primera aproximación** del diseño de la base fue la siguiente:  
 
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base-primera-version.png)
+
+(TODO)
+## Capítulo 4. El resultado final
+(TODO)
 
 
