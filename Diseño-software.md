@@ -31,9 +31,9 @@ El resultado sobre la FPGA sería el siguiente:
 Sencillo, ¿verdad?. Esta es la técnica que hemos usado para mover los 12 servos de los que consta nuestra araña robótica. Mas adelante, mostraremos como realizar movimientos de patas secuencial usando este bloque que nos proporciona la Colección Jedi.
 
 ## Timers
-Nuestro robot es un **cuadrúpedo** (4 patas) y queremos que se desplace por su entorno, pero, a partir de aquí, nos surge un problema: **la coordinación de patas**. En un robot diferencial, no tenemos ese problema, puesto que las ruedas giran al mismo tiempo aunque sus revoluciones sean distintas dependiendo del ángulo de giro que se aplicar, sin embargo, cuando hablamos de un robot con patas, queremos que al desplazarse se mueva de manera coordinada, es decir, moviendo primero una pata, después la otra, etc. Entonces para ello, tenemos que aplicar timers, con la finalidad de controlar los servos de manera secuencial.
+Nuestro robot es un **cuadrúpedo** (4 patas) y queremos que se desplace por su entorno, pero a partir de aquí, nos surge un problema: **la coordinación de patas**. En un robot diferencial, no tenemos ese problema, puesto que las ruedas giran al mismo tiempo aunque sus revoluciones sean distintas dependiendo del ángulo de giro que se quiere aplicar, sin embargo, cuando hablamos de un robot con patas, queremos que al desplazarse se mueva de manera coordinada, es decir, moviendo primero una pata, después la otra, etc. Entonces para ello, tenemos que aplicar timers, con la finalidad de controlar los servos de manera secuencial.
 
 El enfoque es parecido a una **Máquina de Estados**. Empezamos en el primer estado (movimiento de la primera pata), cuando termina, transitamos al siguiente estado (movimiento de la segunda pata), etc.  
 ¿Cómo aplicamos los **timers**? Afortunadamente, la **Colección Jedi** nos proporciona varios bloques dedicados a Timers que nos abstraen de la complejidad interna (uso de hercios, reloj del sistema, etc). El bloque Timer que hemos usado para nuestro robot ha sido **timer-msec**. Para usarla, cargue la colleción Jedi si no la tiene y sobre el menú acceda a **Varios-2**->**Timers**->**timer-msec**
 
-(TODO mostrar herramienta)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/herramienta-timer-msec.gif)
