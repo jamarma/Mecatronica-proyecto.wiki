@@ -13,6 +13,8 @@ El funcionamiento del bloque es la siguiente:
 * **P1** corresponde a la posición que alcanzará el Servo cuando reciba un **1 lógico**
 * **P0** corresponde a la posición que alcanzará el Servo cuando reciba un **0 lógico**
 * Los valores que admitirán P1 y P0 corresponde al tiempo de **ancho de pulso** medido en **micro-segundos**
-Si hacemos doble click en el bloque veremos de forma mas detallada su funcionamiento interno.
 
+Si hacemos doble click en el bloque veremos más detalladamente su **funcionamiento interno**:  
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/inspeccion-bloque-servo-sg90.png)
 
