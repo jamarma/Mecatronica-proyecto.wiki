@@ -3,7 +3,7 @@ Una vez completado la etapa de creación y diseño hardware, el último paso es 
 Existen muchas colecciones de bloques o herramientas para Icestudio que abstraen la dificultad del desarrollo de ciertas actividades a bajo nivel, como puede ser la implementación de timers, puertas lógicas, multiplexores, contadores, movimiento de servo-motores, etc. En nuestro **robot arácnido**, hemos usado la [**Colección JEDI**](https://github.com/FPGAwars/Collection-Jedi) que nos ha permitido controlar micro-servos sg-90 y timers de manera sencilla.
 
 ## Movimiento de Micro-Servos SG-90
-La herramienta de la Colección Jedi para el control de los micro servos se llama **ServoBit-90-Tower-Pro-SG90**, para acceder a ella, cargue la colección Jedi (debe instalarla antes), sobre el menú pinche en **Varios-2**->**Servos**->**TowerPro-SG90**->**Servobit**.  
+La herramienta de la Colección Jedi para el control de los micro servos se llama **ServoBit-90-Tower-Pro-SG90**, para acceder a ella, cargue la colección Jedi (debe instalarla antes), sobre el menú acceda a **Varios-2**->**Servos**->**TowerPro-SG90**->**Servobit**.  
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/herramienta-servo-sg90.gif)
 
@@ -28,4 +28,12 @@ El resultado sobre la FPGA sería el siguiente:
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/video-micro-servo-sg90.gif)
 
-Sencillo, ¿verdad?. Esta es la técnica que hemos usado para mover los 12 servos de los que consta nuestra araña robótica. A continuación mostraremos como realizar movimientos de patas secuencial.
+Sencillo, ¿verdad?. Esta es la técnica que hemos usado para mover los 12 servos de los que consta nuestra araña robótica. Mas adelante, mostraremos como realizar movimientos de patas secuencial usando este bloque que nos proporciona la Colección Jedi.
+
+## Timers
+Nuestro robot es un **cuadrúpedo** (4 patas) y queremos que se desplace por su entorno, pero, a partir de aquí, nos surge un problema: **la coordinación de patas**. En un robot diferencial, no tenemos ese problema, puesto que las ruedas giran al mismo tiempo aunque sus revoluciones sean distintas dependiendo del ángulo de giro que se aplicar, sin embargo, cuando hablamos de un robot con patas, queremos que al desplazarse se mueva de manera coordinada, es decir, moviendo primero una pata, después la otra, etc. Entonces para ello, tenemos que aplicar timers, con la finalidad de controlar los servos de manera secuencial.
+
+El enfoque es parecido a una **Máquina de Estados**. Empezamos en el primer estado (movimiento de la primera pata), cuando termina, transitamos al siguiente estado (movimiento de la segunda pata), etc.  
+¿Cómo aplicamos los **timers**? Afortunadamente, la **Colección Jedi** nos proporciona varios bloques dedicados a Timers que nos abstraen de la complejidad interna (uso de hercios, reloj del sistema, etc). El bloque Timer que hemos usado para nuestro robot ha sido **timer-msec**. Para usarla, cargue la colleción Jedi si no la tiene y sobre el menú acceda a **Varios-2**->**Timers**->**timer-msec**
+
+(TODO mostrar herramienta)
