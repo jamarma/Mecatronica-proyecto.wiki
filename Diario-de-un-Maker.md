@@ -60,7 +60,17 @@ Llegados a este punto ya disponíamos de dos piezas de nuestra pata final y uni�
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/apoyo-y-rodilla-movimiento.png)
 
 ### PATA COXA
-La Coxa es la parte de la pata de un insecto, por el cual esta se une al tórax. Es decir, para nuestra araña será la pieza que pueda unir una pata con la base además de permitirle rotación sobre el eje Z. Nuestro diseño quedó de la siguiente manera:
+La Coxa es la parte de la pata de un insecto, por el cual esta se une al tórax. Es decir, para nuestra araña será la pieza que pueda unir una pata con la base además de permitirle rotación sobre el eje Z. Al igual que en el caso anterior (la rodilla), usamos el banco de trabajo Part Design para poder realizar Sketches en distintos planos. El Sketch principal de la pieza fue el siguiente.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-coxa-sketch.png)
+
+El siguiente paso como siempre fue extruirlo y a continuación hacerle los respectivos agujeros en sus respectivos planos, obteniendo así una primera aproximación de la pieza.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-coxa1.png)
+
+Pensando que ya teníamos la versión final decidimos imprimirla, pero nos encontramos con un problema: la pieza que se puede ver encima de la coxa en la imagen anterior (que tiene dos agujeros) nos dió problemas de impresión. Por culpa de los agujeros que la atraviesan, los bordes de los laterales eran muy finos y a la impresora le costaba mucho imprimir esa parte. Finalmente entonces hicimos el siguiente cambio en el diseño.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-coxa-comparacion.png)
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-coxa-vista.png)
 
