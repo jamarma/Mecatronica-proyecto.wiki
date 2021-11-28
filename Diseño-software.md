@@ -72,3 +72,24 @@ TODO
 
 ## Música
 Una de las cualidades de nuestro robot es que es capaz de reproducir música con un zumbador mientras se mueve. Una de las ventajas que nos proporciona el hardware en comparación con el software que nosotros como programadores conocemos (lenguajes C++, Python, etc) es la **concurrencia**. Con Hardware, todo actúa al mismo tiempo, sin embargo, con el software las instrucciones se ejecutan de manera secuencial y la concurrencia no es más que una ilusión que nos genera el procesador. En este caso, al operar directamente con la FPGA, pensamos en la idea de aportar música al robot a través de su pin número 13.
+
+Para ello, hemos usado la herramienta **MusicPlayer** (sacada del programa [_SampleMusicPlayer.ice_](https://github.com/FPGAwars/icestudio-blocks/tree/master/examples)) creado por **Josep Montoliu i Sanahuja**.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/music-player.png)
+
+El funcionamiento es el siguiente:
+* El bloque admite 2 entradas y 2 salidas
+* La **entrada Len1T** nos sirve para indiciar los hercios por pulso de tiempo (pulso de negra)
+* En la **entrada Song** le asignamos una canción dada en binario. Cada línea que introduzcamos puede ser una nota musical o un silencio
+  * Los 3 primeros bits corresponden a la duración (000 - redonda, 001 - blanca, 010 - negra, 011 - corchea)
+  * Los 5 siguientes bits corresponden a la nota (00000 - silencio, 00001 - DO en Tercera, 11110 - FA en Quinta)
+* La **salida LEDS** está dedicada a representar en binario las notas sobre los leds de la FPGA
+* La **salida Speaker** devuelve el valor PWM de la nota actual. Esta salida la conectamos al pin donde se encuentra conectado nuestro zumbador (pin 13) para producir sonido.
+
+Para nuestro robot hemos querido meter la Marcha Imperial de Star Wars. Queremos que la música suene cuando el usuario pulse el botón SW2 y deje de sonar cuando vuelva a darle. Para ello hemos usado un bloque "Counter" Binario de tal manera que siempre que reciba un 1 lógico, la salida del bloque va rotando entre 0 y 1 provocando el cese o reanudación del sonido. Posteriormente, hemos pasado la canción entera (del pentagrama) a binario (8 bits por nota).  
+El programa en Icestudio queda así:
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/marcha-imperial-music-player.png)
+
+## Y entonces...
+TODO
