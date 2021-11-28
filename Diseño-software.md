@@ -1,3 +1,5 @@
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/portada.png)
+
 ## Introducción
 Una vez completado la etapa de creación y diseño hardware, el último paso es dar inteligencia al robot, es decir, diseñar su software. Para ello, hemos empleado la herramienta [**Icestudio**](https://github.com/FPGAwars/icestudio) que nos permite programar mediante **bloques** sobre la FPGA, a un nivel cercano al hardware, con la diferencia de que es muy **visual** y **fácil** de usar.  
 Existen muchas colecciones de bloques o herramientas para Icestudio que abstraen la dificultad del desarrollo de ciertas actividades a bajo nivel, como puede ser la implementación de timers, puertas lógicas, multiplexores, contadores, movimiento de servo-motores, etc. En nuestro **robot arácnido**, hemos usado la [**Colección JEDI**](https://github.com/FPGAwars/Collection-Jedi) que nos ha permitido controlar micro-servos sg-90 y timers de manera sencilla.
