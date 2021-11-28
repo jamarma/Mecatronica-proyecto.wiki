@@ -71,4 +71,4 @@ El resultado sobre la FPGA sería el siguiente:
 TODO
 
 ## Música
-TODO
+Una de las cualidades de nuestro robot es que es capaz de reproducir música con un zumbador mientras se mueve. Una de las ventajas que nos proporciona el hardware en comparación con el software que nosotros como programadores conocemos (lenguajes C++, Python, etc) es la **concurrencia**. Con Hardware, todo actúa al mismo tiempo, sin embargo, con el software las instrucciones se ejecutan de manera secuencial y la concurrencia no es más que una ilusión que nos genera el procesador. En este caso, al operar directamente con la FPGA, pensamos en la idea de aportar música al robot a través de su pin número 13.
