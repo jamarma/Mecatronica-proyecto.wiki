@@ -47,12 +47,26 @@ Una vez hecho el boceto lo que hicimos es extruirla al igual que en el caso ante
 
 Ahora queríamos redondear los bordes en el plano ZY (además de añadirle unos agujeros) y aquí comenzaron nuestros problemas... Nos dimos cuenta de que para crear Sketches en distintos planos necesitábamos haber creado el Sketch en el banco de trabajo Part Desing, por lo tanto nos tocó volver a repetir de nuevo el diseño de la pieza en dicho banco.
 
-CONTINUARÁ...
+A parte de los agujeros con forma cilíndrica, necesitábamos hacerle otros para introducir la pieza del servo que nos permitía anclarlo a la pieza. Los Sketches que nos utilizamos para hacer dichos agujeros fueron los siguientes.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/agujeros-rodilla-sketches.png)
+
+Y entonces finalmente tras redondear las aristas de nuestra pieza, el resultado final quedó tal cual que así.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-rodilla.png)
+
+Llegados a este punto ya disponíamos de dos piezas de nuestra pata final y uniéndolas a través de un servor-motor ya podíamos mover la pata apoyo respecto a un eje de giro de la rodilla.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/apoyo-y-rodilla-movimiento.png)
 
 ### PATA COXA
-La Coxa es la parte de la pata de un insecto, por el cual esta se une al tórax. Es decir, para nuestra araña sera la pieza que pueda unir una pata con la base además de permitirle rotación sobre el eje Z. Nuestro diseño quedó de la siguiente manera:
+La Coxa es la parte de la pata de un insecto, por el cual esta se une al tórax. Es decir, para nuestra araña será la pieza que pueda unir una pata con la base además de permitirle rotación sobre el eje Z. Nuestro diseño quedó de la siguiente manera:
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-coxa-vista.png)
+
+Por último uniendo todas las piezas obtendríamos la pata completa que nos proporcionará un alto grado de movimiento para nuestro SpiderBot. Podrá subir y bajar tanto la rodilla como la pata apoyo, y además podrá desplazar la pata completa hacia delante y hacia detrás gracias a la rotación en el eje Z de la coxa.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/pata-completa-movimiento.png)
 
 ### UNIÓN-ARTICULACIÓN
 Esta pieza es clave para permitir movilidad entre articulaciones, se coloca debajo del motor provocando que la pieza comprometida gire en torno a su eje.
@@ -60,6 +74,7 @@ Esta pieza es clave para permitir movilidad entre articulaciones, se coloca deba
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/union-articulacion-vista.png)
 
 ## Capítulo 3. Diseño 3D de la base arácnida
+
 La idea era crear una estructura de 2 piezas que se pudieran encajar sin necesidad de tornillos y tuviera soporte para la FPGA. Le hicimos huecos en la pieza de arriba con la intención de hacer pasar por ahí los cables de los servos para mejorar la estética del robot. La **primera aproximación** del diseño de la base fue la siguiente:  
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base-primera-version.png)
