@@ -14,7 +14,7 @@ El funcionamiento del bloque es la siguiente:
 * **P0** corresponde a la posición que alcanzará el Servo cuando reciba un **0 lógico**
 * Los valores que admitirán P1 y P0 corresponde al tiempo de **ancho de pulso** medido en **micro-segundos**
 
-Si hacemos doble click en el bloque veremos más detalladamente su **funcionamiento interno**:  
+Si hacemos **doble click** en el bloque veremos más detalladamente su **funcionamiento interno**:  
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/inspeccion-bloque-servo-sg90.png)
 
@@ -38,8 +38,32 @@ El enfoque es parecido a una **Máquina de Estados**. Empezamos en el primer est
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/herramienta-timer-msec.gif)
 
+El funcionamiento del bloque es el siguiente:
+* El timer-msec admite 2 entradas y tiene 2 salidas (p y tic)
+* Una de las entradas es el **arranque del Temporizador**. Se activará cuando reciba un 1 lógico.
+* Otra de las entradas es el tiempo de espera que estará el Temporizador actuando.
+* La **salida p** es el ancho de pulso del temporizador. Emitirá un 1 lógico mientras dure la espera indicada por el programador.
+* La **salida tic** emitirá un 1 lógico en el flanco de bajada del temporizador. En otras palabras, cuando termine el tiempo de espera, dicha salida se pondrá a 1.
+
+Si hacemos **doble click** en el bloque veremos más detalladamente su **funcionamiento interno**
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/inspeccion-bloque-timer-msec.png)
+
 ### Ejemplo
-Encendido secuencial de Leds (bucle while) - TODO
+Para el uso de timers necesario para el movimiento de las patas, hemos creado previamente un programa de prueba, consistente en el encendido de los Leds 0-3-7 de manera repetitiva usando timers de 400 milisegundos. Aqui se nos plantea 2 subobjetivos que tendremos en cuenta y debemos resolver:
+#### Bucle Infinito
+La idea es que se enciendan los leds 0-3-7 de manera secuencial y repetitiva. El bucle while-true que conocemos de los lenguajes de programación nos permite ejecutar sentencias de código de manera repetitiva e infinita. Pero, ¿como hacemos eso en el hardware?. Como dijimos anteriormente, en el Timer de icestudio se emite un **tic** siempre que termina el temporizador, de modo que esa salida nos servirá para **realimentar** el primer timer del primer led. Es decir, crearemos un bucle con los timers.
+#### Activación del primer Timer.
+Para la activación del primer timer necesitamos introducir un 1 lógico por la entrada "Arranque de Temporizador" cuando presionemos el botón SW1 de la FPGA. También, debe recibir un 1 del último timer, ya que lo que queremos es un bucle infinito. Por tanto, la mejor manera es unir la entrada del botón y la salida del último timer con una puerta lógica OR.
+
+El programa en icestudio quedaría así:
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/encendido-leds-timers.png)
+
+El resultado sobre la FPGA sería el siguiente:
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/video-timers-leds.gif)
+
 
 ## Movimiento de patas
 TODO
