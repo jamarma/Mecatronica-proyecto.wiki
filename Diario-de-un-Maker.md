@@ -85,11 +85,22 @@ Esta pieza es clave para permitir movilidad entre articulaciones, se coloca deba
 
 ## Capítulo 3. Diseño 3D de la base arácnida
 
-La idea era crear una estructura de 2 piezas que se pudieran encajar sin necesidad de tornillos y tuviera soporte para la FPGA. Le hicimos huecos en la pieza de arriba con la intención de hacer pasar por ahí los cables de los servos para mejorar la estética del robot. La **primera aproximación** del diseño de la base fue la siguiente:  
+La idea era crear una estructura de 2 piezas que se pudieran encajar sin necesidad de tornillos y tuviera soporte para la FPGA. Le hicimos huecos en la pieza de arriba con la intención de hacer pasar por ahí los cables de los servos para mejorar la estética del robot. La **primera aproximación** del diseño de la base fue la siguiente.
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base-primera-version.png)
 
-(TODO)
+Aunque esta base era ya perfectamente usable, decidimos realizar modificaciones en ella para darle un aspecto más arácnido. En primer lugar realizamos un boceto en Inkscape para tener las ideas claras de lo que íbamos a diseñar.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/boceto_base.png)
+
+Y posteriormente plasmamos nuestra idea en FreeCad realizando el modelado 3D.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base_abajo.png)
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base_arriba.png)
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base_completa.gif)
+
 ## Capítulo 4. El resultado final
 (TODO)
 
