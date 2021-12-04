@@ -93,6 +93,11 @@ El siguiente paso es atribuir a cada Servo los estados en los que son los protag
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/estados-servos-pata-1.png)
 
+### Movimiento de 2 o más patas
+A medida que queremos mover más patas más difícil es el diseño, ya que tendremos más estados a tener en cuenta. Es importante indicar lo siguiente: Los Servos de Rotación que unen la base con las coxas tienen la desventaja de que tienen que aguantar su posición de avance hasta que finalicen todos los estados para que en el último (**estado de recuperación** - etiqueta **restart**) todos los servos de la base se muevan para desplazar el cuerpo. Por tanto, en los primeros servos de rotación se acumulará un árbol de puertas lógicas **OR** con estados. Esa es una desventaja que hace difícil programar la acción de caminar. Pero, obtendremos el movimiento deseado
+
+En el programa de icestudio [**_pata-1-2-3-4.ice_**](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/programas/pata-1-2-3-4.ice) podréis ver el desarrollo de la acción "Caminar" de nuestro SpiderBot.
+
 
 ## Música
 Una de las cualidades de nuestro robot es que es capaz de reproducir música con un zumbador mientras se mueve. Una de las ventajas que nos proporciona el hardware en comparación con el software que nosotros como programadores conocemos (lenguajes C++, Python, etc) es la **concurrencia**. Con Hardware, todo actúa al mismo tiempo, sin embargo, con el software las instrucciones se ejecutan de manera secuencial y la concurrencia no es más que una ilusión que nos genera el procesador. En este caso, al operar directamente con la FPGA, pensamos en la idea de aportar música al robot a través de su pin número 13.
