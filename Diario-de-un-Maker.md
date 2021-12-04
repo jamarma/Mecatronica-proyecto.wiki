@@ -1,6 +1,7 @@
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/portada.png)
 
-¡Hola! Bienvenido a **Diario de un Maker**. Aquí encontrarás una especie de diario personal en el que documentaremos toda nuestra aventura desarrollando a **SpiderBot**. Podrás leer tanto los logros como los problemas que nos vayan surgiendo por el camino. ¡Disfruta de esta experiencia!.
+## Introducción
+¡Hola! Bienvenido a **Diario de un Maker**. Aquí encontrarás una especie de diario personal en el que documentaremos toda nuestra aventura desarrollando a **SpiderBot**. Podrás leer tanto los logros como los problemas que nos vayan surgiendo por el camino.
 
 ## Capítulo 1. Nuestros primeros pasos en el diseño 3D.
 Es la primera vez que nos adentramos en este mundo, nunca antes habíamos hecho diseños en 3D. Nosotros estamos aprendiendo a diseñar en [FreeCAD](https://www.freecadweb.org/) gracias a la siguiente [documentación](https://github.com/myTeachingURJC/Mecatronica/wiki/L3:-Dise%C3%B1o-3D.-FreeCAD) proporcionada por [Obijuan](https://github.com/Obijuan).
