@@ -83,7 +83,11 @@ Esta pieza es clave para permitir movilidad entre articulaciones, se coloca deba
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/union-articulacion-vista.png)
 
-## Capítulo 3. Diseño 3D de la base arácnida
+## Capítulo 3. Moviendo una pata por primera vez
+
+(TODO)
+
+## Capítulo 4. Diseño 3D de la base arácnida
 
 La idea era crear una estructura de 2 piezas que se pudieran encajar sin necesidad de tornillos y tuviera soporte para la FPGA. Le hicimos huecos en la pieza de arriba con la intención de hacer pasar por ahí los cables de los servos para mejorar la estética del robot. La **primera aproximación** del diseño de la base fue la siguiente.
 
@@ -93,15 +97,26 @@ Aunque esta base era ya perfectamente usable, decidimos realizar modificaciones 
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/boceto_base.png)
 
-Y posteriormente plasmamos nuestra idea en FreeCad realizando el modelado 3D.
-
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base_abajo.png)
+Y posteriormente plasmamos nuestra idea en FreeCad realizando el modelado 3D. En primer lugar diseñamos lo que sería la "tapa" de arriba, aquí es donde se encontrará el soporte para la FPGA Alhambra II.
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base_arriba.png)
 
+Y a continuación diseñamos la "tapa" de abajo. Como se puede ver esta tiene además una especie de agujero dentro, hicimos esto con la idea de instalar dentro del cuerpo de SpiderBot una batería.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base_abajo.png)
+
+Por último, añadir que abandonamos la idea de encajar las dos "tapas" sin tornillos porque pensamos que la "tapa de abajo se podía caer al elevarse la araña. Entonces en su lugar hicimos agujeros que atravesasen todo el cuerpo y poder poner tornillos con sus respectivas tuercas.
+
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base_completa.gif)
 
-## Capítulo 4. El resultado final
+## Capítulo 5. Visualizando el diseño 3D completo de nuestro SpiderBot
+
 (TODO)
 
+## Capítulo 6. Complentando el montaje de SpiderBot
 
+(TODO)
+
+## Capítulo 7. Sus primeros pasos
+
+(TODO)
