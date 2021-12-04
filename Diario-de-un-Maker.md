@@ -105,7 +105,7 @@ Y a continuación diseñamos la "tapa" de abajo. Como se puede ver esta tiene ad
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base_abajo.png)
 
-Por último, añadir que abandonamos la idea de encajar las dos "tapas" sin tornillos porque pensamos que la "tapa de abajo se podía caer al elevarse la araña. Entonces en su lugar hicimos agujeros que atravesasen todo el cuerpo y poder poner tornillos con sus respectivas tuercas.
+Por último, añadir que abandonamos la idea de encajar las dos "tapas" sin tornillos porque pensamos que la "tapa" de abajo se podía caer al elevarse la araña. Entonces en su lugar hicimos agujeros que atravesasen todo el cuerpo y poder poner tornillos con sus respectivas tuercas.
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/base_completa.gif)
 
