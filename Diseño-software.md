@@ -68,7 +68,31 @@ El resultado sobre la FPGA sería el siguiente:
 
 
 ## Movimiento de patas
-TODO
+Una vez aprendido qué herramientas usar para mover los servos y poner timers, ya seremos capaces de mover todas las patas.
+Debido a la gran cantidad de servos que posee nuestro robot, hemos hecho un dibujo de la planta de la araña con la enumeración de los motores para saber que servos mover y cuales no.
+
+(TODO mostrar dibujo)
+
+La idea del **desplazamiento** consiste en mover hacia delante primero las patas delanteras y después las traseras, todas de manera secuencial, y en el paso final, rotar todas las articulaciones de la base con las coxas para generar el desplazamiento del cuerpo sobre el plano XY.
+
+Para abordar este objetivo, primero debemos ser capaces de mover la primera pata.
+### Movimiento de 1 pata.
+Tomando como guía el apartado [**Movimiento de Micro Servos SG90**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software#movimiento-de-micro-servos-sg-90), tenemos que mover 3 servos a los que hemos llamado SERVO D0, SERVO D1 y SERVO D2, debido a su colocación en la FPGA. Para ello, tenemos que idear una máquina de estados (estados IDLE, 0, 1, y 2):
+* En el **estado IDLE**, no moveremos nada,
+* En el **estado 0**, moveremos el servo d0 (pata apoyo) y d1 (coxa-rodilla) para levantar la pata.
+* En el **estado 1**, moveremos el servo d2 (base-coxa) para generar una rotación en Z.
+* En el **estado 2**, moveremos los servos d0 (pata apoyo) y d1 (coxa-rodilla) para bajar la pata.
+* En el **estado 3** - **retorno a IDLE** moveremos de nuevo el servo d2 (base-coxa) para recuperar. Cuando probemos con más patas, esta rotación solo ocurrirá en el último estado. Lo llamaremos, **estado de recuperación**. En realidad es el punto de retorno de nuestro bucle infinito que es "caminar".
+Como podréis imaginar, son varios detalles a tener en cuenta. Para la secuencia de los estados hemos usado timers de esta manera:
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/secuencia-estados.png)
+
+El pistoletazo de salida de nuestra máquina de estados lo determina la pulsación del botón SW1 que manda un 1 lógico al demultiplexor para su activación. Una vez que comienza el bucle, en el primer temporizador no hacemos nada (IDLE) y en los restantes aplicamos los estados. La etiqueta **restart** es lo que llamaríamos el estado de transición número 3 hacia el estado inactivo. Cada transición se realiza mediante la salida **tic** de cada timer, que manda un solo bit a 1 a la entrada del siguiente cuando termina el contador.
+
+El siguiente paso es atribuir a cada Servo los estados en los que son los protagonistas del movimiento. Por ejemplo, el servo D0 tendrá que alcanzar la posición marcada por P1 cuando esté en el **estado 0** o en el **estado 1**. Para estas relaciones hemos usado **puertas lógicas OR**. El resultado aplicado a los 3 servos es el siguiente:
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/estados-servos-pata-1.png)
+
 
 ## Música
 Una de las cualidades de nuestro robot es que es capaz de reproducir música con un zumbador mientras se mueve. Una de las ventajas que nos proporciona el hardware en comparación con el software que nosotros como programadores conocemos (lenguajes C++, Python, etc) es la **concurrencia**. Con Hardware, todo actúa al mismo tiempo, sin embargo, con el software las instrucciones se ejecutan de manera secuencial y la concurrencia no es más que una ilusión que nos genera el procesador. En este caso, al operar directamente con la FPGA, pensamos en la idea de aportar música al robot a través de su pin número 13.
