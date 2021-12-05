@@ -121,3 +121,7 @@ Por último, añadir que abandonamos la idea de encajar las dos "tapas" sin torn
 ## Capítulo 7. Sus primeros pasos
 
 (TODO)
+
+## Autores
+* Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
+* Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
