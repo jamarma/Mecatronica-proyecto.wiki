@@ -51,7 +51,7 @@ Juntando todas esas necesidades, los servomotores perfectos para **SpiderBot** c
 * **Longitud del cable**: 20 cm
 * **Peso**: 9g
 
-El micro-servo admite voltajes de entre 4.8 V y 6.0 V, a continuación se puede ver una comparativa de su funcionamiento dependiendo del voltaje proporcionado.
+El micro-servo admite voltajes de entre **4.8 V y 6.0 V**, a continuación se puede ver una comparativa de su funcionamiento dependiendo del voltaje proporcionado.
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/tabla_servo.png)
 
