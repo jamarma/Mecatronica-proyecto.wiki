@@ -137,3 +137,7 @@ En el siguiente video, podréis ver el intento de nuestro robot por andar:
 Esta es la primera versión de SPIDER-BOT, nuestra primera toma de contacto con un robot de 4 patas. A pesar de habernos equivocado al final, no todo ha sido en vano, se trata de un proyecto de Makers, un proyecto de Software Libre y como no, contamos con la esperanza de que algún día, esta wiki sirva de inspiración y de ayuda para aquel con las ganas y motivaciones suficientes para sacar adelante SPIDER BOT 2.0
 
 **¡Muchas Gracias!**
+
+## Autores
+* Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
+* Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
