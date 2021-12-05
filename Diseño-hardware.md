@@ -55,8 +55,6 @@ El micro-servo admite voltajes de entre 4.8 V y 6.0 V, a continuación se puede 
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/tabla_servo.png)
 
-**ALZADO, PLANTA Y PERFIL DEL MICRO-SERVO SG90**
-
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/medidas_servo.png)
 
 ## Tornillería
