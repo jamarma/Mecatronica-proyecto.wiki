@@ -93,11 +93,14 @@ El siguiente paso es atribuir a cada Servo los estados en los que son los protag
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/estados-servos-pata-1.png)
 
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/video-movimiento-1-pata.gif)
+
 ### Movimiento de 2 o más patas
 A medida que queremos mover más patas más difícil es el diseño, ya que tendremos más estados a tener en cuenta. Es importante indicar lo siguiente: Los Servos de Rotación que unen la base con las coxas tienen la desventaja de que tienen que aguantar su posición de avance hasta que finalicen todos los estados para que en el último (**estado de recuperación** - etiqueta **restart**) todos los servos de la base se muevan para desplazar el cuerpo. Por tanto, en los primeros servos de rotación se acumulará un árbol de puertas lógicas **OR** con estados. Esa es una desventaja que hace difícil programar la acción de caminar. Pero, obtendremos el movimiento deseado
 
 En el programa de icestudio [**_pata-1-2-3-4.ice_**](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/programas/pata-1-2-3-4.ice) podréis ver el desarrollo de la acción "Caminar" de nuestro SpiderBot.
 
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/video-movimiento-4-patas.gif)
 
 ## Música
 Una de las cualidades de nuestro robot es que es capaz de reproducir música con un zumbador mientras se mueve. Una de las ventajas que nos proporciona el hardware en comparación con el software que nosotros como programadores conocemos (lenguajes C++, Python, etc) es la **concurrencia**. Con Hardware, todo actúa al mismo tiempo, sin embargo, con el software las instrucciones se ejecutan de manera secuencial y la concurrencia no es más que una ilusión que nos genera el procesador. En este caso, al operar directamente con la FPGA, pensamos en la idea de aportar música al robot a través de su pin número 13.
@@ -120,5 +123,17 @@ El programa en Icestudio queda así:
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/marcha-imperial-music-player.png)
 
-## Y entonces...
-TODO
+## Y entonces, quiso andar...
+#### Error cometido.
+La araña al final no consiguió andar como esperábamos. El problema se debía a 2 factores:
+* Hicimos muy grande el cuerpo y sin darnos cuenta, a pesar de ser piezas impresas en 3D, aumentamos mucho el peso que podían soportar los motores. Por lo tanto, cuando queríamos mover una pata, la araña se caía.
+* A la FPGA le costaba dar alimentación a los 12 motores. Dependíamos de un cargador externo que alimentara a la placa con 5 Voltios y 2 Amperios. Aún así, la potencia ha resultado ser muy escasa. Con cualquier esfuerzo adicional, el robot dejaba de moverse.
+
+En el siguiente video, podréis ver el intento de nuestro robot por andar:
+
+[![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/youtube-spider-bot.png)](https://youtu.be/2VF9EY3oTk4)
+
+**SPIDERBOT 1.0**
+Esta es la primera versión de SPIDER-BOT, nuestra primera toma de contacto con un robot de 4 patas. A pesar de habernos equivocado al final, no todo ha sido en vano, se trata de un proyecto de Makers, un proyecto de Software Libre y como no, contamos con la esperanza de que algún día, esta wiki sirva de inspiración y de ayuda para aquel con las ganas y motivaciones suficientes para sacar adelante SPIDER BOT 2.0
+
+**¡Muchas Gracias!**
