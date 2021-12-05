@@ -7,7 +7,29 @@ El diseño 3D de las piezas del robot y su impresión no lo es todo, necesitamos
 
 ## FPGA Alhambra II
 
-(TODO)
+Este será el corazón de SpiderBot. Es una FPGA open source, más concretamente la [FPGA Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA).
+
+### ¿Por qué hemos elegido esta placa?
+Es el motor principal de la asignatura para la que estamos desarrollando este proyecto. Se nos proporcionó dicha FPGA y además una amplia [documentación](https://github.com/myTeachingURJC/Mecatronica/wiki/L5:-Dise%C3%B1o-digital.-FPGAs-Libres.-Icestudio) sobre cómo programarla con [icestudio](https://github.com/FPGAwars/icestudio). Además nos brinda 20 pines directamente embebidos, cosa que por ejemplo un **Arduino** o una **Raspberry Pi** no lo hace.
+
+**La elección de la placa era libre**, pero viendo las ventajas que nos proporcionaba frente a las demás entonces decidimos seleccionarla. También cabe recalcar que uno de los retos que nos pusimos para el proyecto era "programar" a SpiderBot sin la ayuda de **ningún procesador**, entonces ya la decisión por la **FPGA** estaba más que clara.
+
+### ¿Cuáles son sus características?
+Toda la documentación completa la encontrarás [aquí](https://github.com/FPGAwars/Alhambra-II-FPGA), estas son las más generales:
+* Hardware libre
+* Compatible con código abierto e [icestudio](https://github.com/FPGAwars/icestudio)
+* El dispositivo USB FTDI 2232H permite la programación de la FPGA y la interfaz UART en un PC
+* Interruptor electrónico de ON/OFF
+* 8 LEDs para su uso
+* 2 botones para su uso
+* 32 Mb de memoria flash para flujos de hasta 30 bits
+* 20 pines de entrada/salida 3.3V (tolerancia 5V)
+* Todos los pines de entrada/salida incluyen resistencias en serie de 200 ohms
+* Oscilador MEMS de 12 MHZ
+* Botón de reset
+* Fuente de alimentación USB, dos conectores (hasta 4.8 A)
+
+![](https://github.com/FPGAwars/Alhambra-II-FPGA/blob/master/doc/pinout/Alhambra%20II%20V1.0A%20-%20Pinout_v1.0_rev%202%20-%20150%20dpi.png)
 
 ## Servomotor SG90
 
