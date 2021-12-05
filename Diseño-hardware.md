@@ -44,18 +44,16 @@ Estos serán los motores que proporcionen el **movimiento** a las patas de **Spi
 Juntando todas esas necesidades, los servomotores perfectos para **SpiderBot** claramente terminaron siendo los **micro-servos SG90**.
 
 ### ¿Cuáles son sus características?
-
-El micro-servo admite voltajes de entre 4.8 V y 6.0 V, a continuación se puede ver una comparativa de su funcionamiento dependiendo del voltaje proporcionado.
-
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/tabla_servo.png)
-
-Otras especificaciones:
 * **Rango del ancho de pulso**: 900 a 2100 us
 * **Ángulo límite**: 120º
 * **Ancho de banda muerto**: 10 us
 * **Posición de parada**: 1500 us
 * **Longitud del cable**: 20 cm
 * **Peso**: 9g
+
+El micro-servo admite voltajes de entre 4.8 V y 6.0 V, a continuación se puede ver una comparativa de su funcionamiento dependiendo del voltaje proporcionado.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/tabla_servo.png)
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/medidas_servo.png)
 
