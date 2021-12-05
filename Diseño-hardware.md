@@ -59,4 +59,6 @@ El micro-servo admite voltajes de entre **4.8 V y 6.0 V**, a continuación se pu
 
 ## Tornillería
 
-(TODO)
+Los tornillos y tuercas que hemos utilizado para el montaje de **SpiderBot** son:
+* **32 tornillos** rosca chapa de 2x5 mm
+* **5 tornillos** de 4x35 mm con sus respectivas **5 tuercas**
