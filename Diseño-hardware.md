@@ -31,9 +31,33 @@ Toda la documentación completa la encontrarás [aquí](https://github.com/FPGAw
 
 ![](https://github.com/FPGAwars/Alhambra-II-FPGA/blob/master/doc/pinout/Alhambra%20II%20V1.0A%20-%20Pinout_v1.0_rev%202%20-%20150%20dpi.png)
 
-## Servomotor SG90
+## Micro-servo SG90
 
-(TODO)
+Estos serán los motores que proporcionen el **movimiento** a las patas de **SpiderBot**. Usaremos un total de **12 micro-servos SG90**, 3 en cada pata para asegurarnos una buena movilidad.
+
+### ¿Por qué hemos elegido estos motores?
+
+* En **primer lugar** analizamos lo que queríamos hacer: necesitamos mover las distintas prolongaciones de la pata unos determinados grados. Por lo tanto teníamos que usar **servomotores**.
+* En **segundo lugar** ya sabéis que nos propusimos construir un robot de **bajo coste**, por lo tanto los servomotores no debían ser muy caros. Estos mencionados anteriormente son los que mejor relación **calidad-precio** tenían de todos los que encontramos.
+* En **tercer lugar** os podéis imaginar que nuestro robot no iba a ser muy grande (al ser uno de bajo coste) y entonces necesitábamos unos servomotores que fueran **acorde a su tamaño**.
+
+Juntando todas esas necesidades, los servomotores perfectos para **SpiderBot** claramente terminaron siendo los **micro-servos SG90**.
+
+### ¿Cuáles son sus características?
+
+El micro-servo admite voltajes de entre 4.8 V y 6.0 V, a continuación se puede ver una comparativa de su funcionamiento dependiendo del voltaje proporcionado.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/tabla_servo.png)
+
+Otras especificaciones:
+* **Rango del ancho de pulso**: 900 a 2100 us
+* **Ángulo límite**: 120º
+* **Ancho de banda muerto**: 10 us
+* **Posición de parada**: 1500 us
+* **Longitud del cable**: 20 cm
+* **Peso**: 9g
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/medidas_servo.png)
 
 ## Tornillería
 
