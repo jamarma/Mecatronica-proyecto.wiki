@@ -71,7 +71,7 @@ El resultado sobre la FPGA sería el siguiente:
 Una vez aprendido qué herramientas usar para mover los servos y poner timers, ya seremos capaces de mover todas las patas.
 Debido a la gran cantidad de servos que posee nuestro robot, hemos hecho un dibujo de la planta de la araña con la enumeración de los motores para saber que servos mover y cuales no.
 
-(TODO mostrar dibujo)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/enumeracion-servos.png)
 
 La idea del **desplazamiento** consiste en mover hacia delante primero las patas delanteras y después las traseras, todas de manera secuencial, y en el paso final, rotar todas las articulaciones de la base con las coxas para generar el desplazamiento del cuerpo sobre el plano XY.
 
