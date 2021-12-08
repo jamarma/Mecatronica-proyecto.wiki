@@ -114,7 +114,7 @@ Por último, añadir que abandonamos la idea de encajar las dos "tapas" sin torn
 
 ## Capítulo 5. Visualizando el diseño 3D completo de nuestro SpiderBot
 
-(TODO)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_5/freecad-arana.gif)
 
 ## Capítulo 6. Complentando el montaje de SpiderBot
 
