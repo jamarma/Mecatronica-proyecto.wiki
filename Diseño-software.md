@@ -123,6 +123,10 @@ El programa en Icestudio queda así:
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/marcha-imperial-music-player.png)
 
+Tal y como mostramos en el siguiente vídeo, la idea es que mientras nuestro robot mueva las patas suene la Marcha Imperial de Star Wars:
+
+[![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diseno_software/youtube-spider-bot-idea-principal.png)](https://youtu.be/z6lPO9jfj6E)
+
 ## Y entonces, quiso andar...
 #### Error cometido.
 La araña al final no consiguió andar como esperábamos. El problema se debía a 2 factores:
