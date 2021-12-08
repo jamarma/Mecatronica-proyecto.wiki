@@ -86,6 +86,8 @@ Esta pieza es clave para permitir movilidad entre articulaciones, se coloca deba
 
 ## Capítulo 3. Moviendo una pata por primera vez
 
+Una vez que teníamos la primera pata-apoyo, rodilla y coxa decidimos empezar a montar nuestra primera pata. El resultado fue motivador, eramos capaces con 2 servos conectados a la FPGA, realizar un comportamiento secuencial. En la sección [**diseño software**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software) explicaremos como realizar esos movimientos.
+
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/video-1-pata-dm.gif)
 
 ## Capítulo 4. Diseño 3D de la base arácnida
