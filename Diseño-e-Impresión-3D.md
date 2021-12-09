@@ -16,6 +16,10 @@ Si quieres ver de forma resumida cómo diseñamos cada una de las piezas, echa u
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/piezas_pata.png)
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/piezas_cuerpo.png)
 
+## Impresión 3D
+
+(TODO)
+
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
 * Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
