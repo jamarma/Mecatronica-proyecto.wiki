@@ -1,6 +1,20 @@
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/portada.png)
 
-DOCUMENTACIÓN DEL DISEÑO 3D DE NUESTRO ROBOT
+## Introducción
+El **modelado 3D** de **SpiderBot** fue una de las fases más **divertidas** en su proceso de creación, en ella eres libre de dar forma al propio robot que tú estás creando. Tras inspirarnos en varios modelos que encontramos por internet y coger distintas ideas, nos lanzamos a diseñar **nuestras propias** piezas para **SpiderBot**. En esta página encontrarás documentadas cuáles son cada una de esas **piezas** y además tendrás a tu disposición los archivos .stl... **¡podrás imprimirte tu propio SpiderBot!**
+
+Si quieres ver de forma resumida cómo diseñamos cada una de las piezas, echa un vistazo a los capítulos de [Diario de un Maker](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Diario-de-un-Maker).
+
+## Índice de piezas
+* 4 patas apoyo: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/pata-apoyo-derecha.FCStd) | [stl]()
+* 4 rodillas: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/pata-rodilla.FCStd) | [stl]()
+* 4 coxas: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/pata-coxa.FCStd) | [stl]()
+* 8 uniones para articulaciones: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/union-articulacion.FCStd) | [stl]()
+* 1 base superior: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/base_ara%C3%B1a.FCStd) | [stl](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/imprimir/base-arana-arriba.stl)
+* 1 base inferior: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/base_ara%C3%B1a.FCStd) | [stl](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/imprimir/base-arana-arriba.stl)
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/piezas_pata.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/piezas_cuerpo.png)
 
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
