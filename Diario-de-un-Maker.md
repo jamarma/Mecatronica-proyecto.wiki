@@ -140,7 +140,7 @@ Por último, añadir que abandonamos la idea de encajar las dos "tapas" sin torn
 
 Llegados a este punto ya teníamos el diseño en 3D de todas las piezas que iba a componer a SpiderBot, y como la base era bastante grande comparada con las patas iba a tardar más tiempo en imprimir y por lo tanto hasta dentro de unos días no íbamos a poder ver la araña completa montada (teníamos muchas ganas de por fin poder ver lo que habíamos estado creando durante todo este tiempo). Entonces nos hicimos la siguiente pregunta: "¿Por qué no recreamos a SpiderBot en 3D y de esta manera podemos verlo montado?"
 
-Y... ¡eso hicimos!. Lo montamos directamente en 3D y nos quedamos flipando con el resultado. Nuestras ganas de ver a SpiderBot montado en la realidad aumentaron todavía más.
+Y... ¡eso hicimos!. Lo montamos directamente en 3D y nos quedamos flipando con el resultado. Nuestras ganas de ver a SpiderBot en la realidad aumentaron todavía más.
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_6/freecad-arana.gif)
 
