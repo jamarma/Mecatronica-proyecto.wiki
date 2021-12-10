@@ -1,7 +1,7 @@
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/portada.png)
 
 ## Introducción
-El diseño 3D de las piezas del robot y su impresión no lo es todo, necesitamos añadir diferentes componentes hardware a nuestro SpiderBot para culminar de darle vida. En esta página te vamos a informar sobre cada uno de esos componentes que hemos usado.
+El diseño 3D de las piezas del robot y su impresión no lo es todo, necesitamos añadir diferentes componentes hardware a nuestro SpiderBot para culminar de darle vida. En esta página te vamos a informar sobre cada uno de esos componentes que hemos usado. Además al final de la página encontrarás un apartado con el [montaje]() completo.
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/materiales.png)
 
@@ -62,6 +62,35 @@ El micro-servo admite voltajes de entre **4.8 V y 6.0 V**, a continuación se pu
 Los tornillos y tuercas que hemos utilizado para el montaje de **SpiderBot** son:
 * **32 tornillos** rosca chapa de 2x5 mm
 * **5 tornillos** de 4x35 mm con sus respectivas **5 tuercas**
+
+## Montaje de SpiderBot
+Si has llegado hasta aquí es que quieres saber (una vez que tienes las [piezas impresas]() y todos los componentes hardware descritos anteriormente) cómo puedes **montar** tu propio **SpiderBot**. Pues bien, quédate que en este apartado te lo vamos a desvelar todo.
+
+### Montaje de la pata apoyo
+**Materiales necesarios:**
+* 1 pata apoyo impresa
+* 4 tornillos rosca chapa de 2x5mm
+* 1 micro-servo SG90
+* 1 unión para articulación
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/despiece_pata_apoyo.png)
+
+### Montaje de la coxa
+**Materiales necesarios:**
+* 1 coxa impresa
+* 4 tornillos rosca chapa de 2x5mm
+* 1 micro-servo SG90
+* 1 unión para articulación
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/despiece_coxa.png)
+
+### Montaje pata completa
+**Materiales necesarios:**
+* 1 pata apoyo montada
+* 1 rodilla impresa
+* 1 coxa montada
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/pata_completa_real.png)
 
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
