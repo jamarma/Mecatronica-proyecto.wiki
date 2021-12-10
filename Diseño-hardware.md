@@ -64,7 +64,7 @@ Los tornillos y tuercas que hemos utilizado para el montaje de **SpiderBot** son
 * **5 tornillos** de 4x35 mm con sus respectivas **5 tuercas**
 
 ## Montaje de SpiderBot
-Si has llegado hasta aquí es que quieres saber (una vez que tienes las [piezas impresas]() y todos los componentes hardware descritos anteriormente) cómo puedes **montar** tu propio **SpiderBot**. Pues bien, quédate que en este apartado te lo vamos a desvelar todo.
+Si has llegado hasta aquí es que quieres saber (una vez que tienes las [piezas impresas](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-e-Impresi%C3%B3n-3D) y todos los componentes hardware descritos anteriormente) cómo puedes **montar** tu propio **SpiderBot**. Pues bien, quédate que en este apartado te lo vamos a desvelar todo.
 
 ### Montaje de la pata apoyo
 **Materiales necesarios:**
