@@ -90,6 +90,8 @@ Si has llegado hasta aquí es que quieres saber (una vez que tienes las [piezas 
 * 1 rodilla impresa
 * 1 coxa montada
 
+Gracias a su diseño, una vez que has **montado** todos los componentes descritos anteriormente, únicamente tienes que **encajar** unas piezas con otras para obtener una pata de **SpiderBot** completa.
+
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/pata_completa_real.png)
 
 ## Autores
