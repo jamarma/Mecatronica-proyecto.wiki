@@ -94,6 +94,27 @@ Gracias a su diseño, una vez que has **montado** todos los componentes descrito
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/pata_completa_real.png)
 
+### Montaje base superior
+**Materiales necesarios:**
+* 1 base superior impresa
+* 4 micro-servo SG90
+* 8 tornillos rosca chapa de 2x5mm
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/despiece_base_arriba.png)
+
+### Motaje base completa
+**Materiales necesarios:**
+* 1 base superior montada
+* 1 base inferior impresa
+* 5 tornillos e 4x35 mm con sus respectivas 5 tuercas
+* 4 coxas o 4 patas completas
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/despiece_base_completa.png)
+
+Llegados a este punto sólo quedaría **acoplar** el resultante de las **patas** a las **coxas** ya incrustadas en la base. O en caso de que se hayan montado las **patas** primero, puedes unirlas directamente a la base tal como se ve en el **despiece anterior** (pero con la **pata completa** en vez de sólo la **coxa**).
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/ara%C3%B1a_completa.png)
+
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
 * Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
