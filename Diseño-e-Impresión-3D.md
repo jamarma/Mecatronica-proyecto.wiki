@@ -11,7 +11,7 @@ Si quieres ver de forma resumida cómo diseñamos cada una de las piezas, echa u
 * 4 coxas: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/pata-coxa.FCStd) | [stl](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/imprimir/coxas.stl)
 * 8 uniones para articulaciones: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/union-articulacion.FCStd) | [stl](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/imprimir/union-articulaciones.stl)
 * 1 base superior: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/base_ara%C3%B1a.FCStd) | [stl](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/imprimir/base-arana-arriba.stl)
-* 1 base inferior: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/base_ara%C3%B1a.FCStd) | [stl](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/imprimir/base-arana-arriba.stl)
+* 1 base inferior: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/base_ara%C3%B1a.FCStd) | [stl](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/cuerpo/imprimir/base-arana-abajo.stl)
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/piezas_pata.png)
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/piezas_cuerpo.png)
