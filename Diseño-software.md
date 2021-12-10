@@ -130,7 +130,7 @@ Tal y como mostramos en el siguiente vídeo, la idea es que mientras nuestro rob
 ## Y entonces, quiso andar...
 #### Error cometido.
 La araña al final no consiguió andar como esperábamos. El problema se debía a 2 factores:
-* Hicimos muy grande el cuerpo y sin darnos cuenta, a pesar de ser piezas impresas en 3D, aumentamos mucho el peso que podían soportar los motores. Por lo tanto, cuando queríamos mover una pata, la araña se caía.
+* Hicimos muy grande el cuerpo, por lo que las 4 patas estaban muy alejadas entre sí. Debido a eso, era propenso a perder el equilibrio. Por lo tanto, cuando queríamos mover una pata, la araña se caía.
 * A la FPGA le costaba dar alimentación a los 12 motores. Dependíamos de un cargador externo que alimentara a la placa con 5 Voltios y 2 Amperios. Aún así, la potencia ha resultado ser muy escasa. Con cualquier esfuerzo adicional, el robot dejaba de moverse.
 
 En el siguiente video, podréis ver el intento de nuestro robot por andar:
