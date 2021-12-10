@@ -18,7 +18,12 @@ Si quieres ver de forma resumida cómo diseñamos cada una de las piezas, echa u
 
 ## Impresión 3D
 
-(TODO)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/pata_apoyo_impresion.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/rodilla_impresion.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/coxa_impresion.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/union_articulacion_impresion.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/base_arriba_impresion.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/base_abajo_impresion.png)
 
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
