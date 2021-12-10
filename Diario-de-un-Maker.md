@@ -110,7 +110,7 @@ Lo primero de todo fue controlar los micro-servos usando [Icestudio](https://ice
 
 Aprendiendo de todo lo anterior llegó un momento en que el movimiento básico ya lo teníamos controlado, pero no sabíamos como programar un comportamiento secuencial en bucle ni como aplicar timers en esta nueva forma de programar. Tras días de investigación todo eso lo terminamos por pulir y conseguimos... ¡nuestro primer movimiento secuencial!.
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/video-1-pata-dm.gif)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_4/video-1-pata-dm.gif)
 
 En la sección [**Diseño software**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software) explicaremos como realizar esos movimientos.
 
@@ -118,27 +118,27 @@ En la sección [**Diseño software**](https://github.com/jmrtzma/Mecatronica-pro
 
 La idea era crear una estructura de 2 piezas que se pudieran encajar sin necesidad de tornillos y tuviera soporte para la FPGA. Le hicimos huecos en la pieza de arriba con la intención de hacer pasar por ahí los cables de los servos para mejorar la estética del robot. La **primera aproximación** del diseño de la base fue la siguiente.
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_4/base-primera-version.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_5/base-primera-version.png)
 
 Aunque esta base era ya perfectamente usable, decidimos realizar modificaciones en ella para darle un aspecto más arácnido. En primer lugar realizamos un boceto en Inkscape para tener las ideas claras de lo que íbamos a diseñar.
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_4/boceto_base.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_5/boceto_base.png)
 
 Y posteriormente plasmamos nuestra idea en FreeCad realizando el modelado 3D. En primer lugar diseñamos lo que sería la "tapa" de arriba, aquí es donde se encontrará el soporte para la FPGA Alhambra II.
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_4/base_arriba.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_5/base_arriba.png)
 
 Y a continuación diseñamos la "tapa" de abajo. Como se puede ver esta tiene además una especie de agujero dentro, hicimos esto con la idea de instalar dentro del cuerpo de SpiderBot una batería.
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_4/base_abajo.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_5/base_abajo.png)
 
 Por último, añadir que abandonamos la idea de encajar las dos "tapas" sin tornillos porque pensamos que la "tapa" de abajo se podía caer al elevarse la araña. Entonces en su lugar hicimos agujeros que atravesasen todo el cuerpo y poder poner tornillos con sus respectivas tuercas.
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_4/base_completa.gif)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_5/base_completa.gif)
 
 ## Capítulo 6. Visualizando el diseño 3D completo de nuestro SpiderBot
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_5/freecad-arana.gif)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_6/freecad-arana.gif)
 
 ## Capítulo 7. Complentando el montaje de SpiderBot
 
