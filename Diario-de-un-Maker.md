@@ -84,13 +84,37 @@ Esta pieza es clave para permitir movilidad entre articulaciones, se coloca deba
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_2/union-articulacion-vista.png)
 
-## Capítulo 3. Moviendo una pata por primera vez
+## Capítulo 3. Imprimiendo nuestras primeras piezas
 
-Una vez que teníamos la primera pata-apoyo, rodilla y coxa decidimos empezar a montar nuestra primera pata. El resultado fue motivador, eramos capaces con 2 servos conectados a la FPGA, realizar un comportamiento secuencial. En la sección [**diseño software**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software) explicaremos como realizar esos movimientos.
+Antes de nada queremos dar las gracias a [@JhonDL](https://github.com/JhonDL), porque gracias a él pudimos imprimir todas las piezas de SpiderBot. Nos cedió su propia impresora 3D y se encargo personalmente de imprimirnos todo. 
+
+Entonces... una vez que teníamos el diseño completo de la pata nos propusimos lanzar al mundo de la impresión 3D, pero esto no sucedió directamente. Siguiendo los consejos de nuestro profesor, antes de imprimir las piezas originales decidimos imprimir unos "test". Esto nos permitiría comprobar si el tamaño de los distintos huecos/agujeros eran compatibles con nuestros motores, tornillos ...
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/tests.png)
+
+Para nuestra sorpresa... ¡no entraban ni los tornillos ni el micro-servo en los test!. Menos mal que seguimos los consejos de [Obijuan](https://github.com/Obijuan) e hicimos esas pequeñas pruebas, sino llegados a este punto tendríamos 3 piezas inservibles y varias horas de impresión malgastadas.
+
+Ahora, habiendo aprendido de los errores y modificando las piezas originales... ya dimos el paso e imprimimos las piezas completas.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/primera_impresion.png)
+
+## Capítulo 4. Moviendo una pata por primera vez
+
+Ya teníamos todo lo necesario para armar nuestra primera pata completa y eso no nos podía hacer más ilusión. Nada más tener todas las piezas en mano nos pusimos manos a la obra y... ¡completamos el montaje de nuestra primera estructura diseñada por nosotros de nuestras vidas!. En la página de [Diseño hardware](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-hardware) documentaremos cómo se arman las patas.
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/pata_montada.jpg)
+
+Si ya nos hizo ilusión verla montada, no os podéis imaginar la ilusión que nos hizo verla realizar sus primeros movimientos. Aunque al principio no fue todo tan bonito, era también nuestra primera vez programando directamente en hardware y no sabíamos como llevar a cabo muchas cosas. Tener en cuenta que lo que estamos usando es una FPGA (más información en [Diseño hardware](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-hardware) y [Diseño software](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software)) y que no se puede programar directamente de la forma en la que por ejemplo haríamos con Arduino.
+
+Lo primero de todo fue controlar los micro-servos usando [Icestudio](https://icestudio.io/), por no tener en cuenta los rangos de movimiento ni la calibración en una de las ejecuciones las piezas de la pata salieron volando... jaja. No sabíamos que los servomotores que estábamos usando podrían llegar a tener tanta fuerza.
+
+Aprendiendo de todo lo anterior llegó un momento en que el movimiento básico ya lo teníamos controlado, pero no sabíamos como programar un comportamiento secuencial en bucle ni como aplicar timers en esta nueva forma de programar. Tras días de investigación todo eso lo terminamos por pulir y conseguimos... ¡nuestro primer movimiento secuencial!.
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_3/video-1-pata-dm.gif)
 
-## Capítulo 4. Diseño 3D de la base arácnida
+En la sección [**Diseño software**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software) explicaremos como realizar esos movimientos.
+
+## Capítulo 5. Diseño 3D de la base arácnida
 
 La idea era crear una estructura de 2 piezas que se pudieran encajar sin necesidad de tornillos y tuviera soporte para la FPGA. Le hicimos huecos en la pieza de arriba con la intención de hacer pasar por ahí los cables de los servos para mejorar la estética del robot. La **primera aproximación** del diseño de la base fue la siguiente.
 
@@ -112,15 +136,15 @@ Por último, añadir que abandonamos la idea de encajar las dos "tapas" sin torn
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_4/base_completa.gif)
 
-## Capítulo 5. Visualizando el diseño 3D completo de nuestro SpiderBot
+## Capítulo 6. Visualizando el diseño 3D completo de nuestro SpiderBot
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_5/freecad-arana.gif)
 
-## Capítulo 6. Complentando el montaje de SpiderBot
+## Capítulo 7. Complentando el montaje de SpiderBot
 
 (TODO)
 
-## Capítulo 7. Sus primeros pasos
+## Capítulo 8. Sus primeros pasos
 
 (TODO)
 
