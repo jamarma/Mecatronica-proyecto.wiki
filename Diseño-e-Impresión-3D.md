@@ -5,6 +5,8 @@ El **modelado 3D** de **SpiderBot** fue una de las fases más **divertidas** en 
 
 Si quieres ver de forma resumida cómo diseñamos cada una de las piezas, echa un vistazo a los capítulos de [Diario de un Maker](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Diario-de-un-Maker).
 
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/ara%C3%B1a_completa.png)
+
 ## Índice de piezas
 * 4 patas apoyo: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/pata-apoyo-derecha.FCStd) | [stl](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/imprimir/patas-apoyo.stl)
 * 4 rodillas: [freecad](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/pata-rodilla.FCStd) | [stl](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/disenos/patas/imprimir/rodillas.stl)
