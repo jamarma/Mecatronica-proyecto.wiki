@@ -27,6 +27,21 @@ Si quieres ver de forma resumida cómo diseñamos cada una de las piezas, echa u
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/base_arriba_impresion.png)
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_impresion_3D/base_abajo_impresion.png)
 
+## Impresoras 3D
+Las impresoras 3D que se han usado para imprimir las piezas han sido:
+* [**Prusa mk3s**](https://www.prusa3d.com/es/producto/kit-original-prusa-i3-mk3s-3/?currency=eur&gclid=EAIaIQobChMIjvqluYvc9AIVRajVCh3COA0QEAQYASABEgKeZPD_BwE)
+* [**Creality CR-10**](https://www.banggood.com/es/Creality-3D-CR-10S-Pro-V2-Firmware-Upgrading-DIY-3D-Printer-Kit-300+300+400-Print-Size-With-Auto-Leveling-or-Dual-Gear-Extrusion-or-Resume-Print-or-Colorful-Touch-Screen-p-1557884.html?utm_source=googleshopping&utm_medium=cpc_organic&gmcCountry=ES&utm_content=minha&utm_campaign=minha-es-es-pc&currency=EUR&cur_warehouse=ES&createTmp=1&utm_source=googleshopping&utm_medium=cpc_bgs&utm_content=dcr&utm_campaign=dcr-ssc-es-es-all-0716&ad_id=533973139846&gclid=EAIaIQobChMI46yh94vc9AIVRIXVCh3DMgwhEAQYASABEgITrPD_BwE)
+
+Cualquier otra impresora es igual de válida. Sin embargo, hay que tener en cuenta ciertos parámetros para que la impresión de las piezas se realice de la mejor manera posible:
+1. **Velocidad**.
+2. **Aceleración**.
+3. **Diámetro de la boquilla**.
+4. **Altura de capa**.
+5. **Volumen de extrusión**
+6. **Extrusor y Diámetro del filamento**
+7. **Temperatura de extrusión**
+8. **Firmeza estructural e inercia**
+
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
 * Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
