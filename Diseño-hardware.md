@@ -57,6 +57,14 @@ El micro-servo admite voltajes de entre **4.8 V y 6.0 V**, a continuación se pu
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/medidas_servo.png)
 
+### Calibración
+Una vez que uno compra unos servos o tiene que reutilizar uno ya usado, debe calibrarlos ya que el rotor no esta posicionado de la misma forma que el rotor de otro servo, lo que nos puede generar problemas a la hora de igualar los ángulos de las patas.
+Para ello, hicimos un programa en **icestudio** para la [**calibración**](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/src/programas/calibracion.ice):
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/calibraci%C3%B3n_motores.png)
+
+En la sección [**_diseño software_**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software) veremos el funcionamiento de este bloque en icestudio. Básicamente lo que estamos haciendo es fijar a 90 grados el rotor tanto si recibe un 1 como si recibe un 0 lógico. Una vez que hayamos calibrado todos los motores estaremos listos para insertarlos en las patas de la araña.
+
 ## Tornillería
 
 Los tornillos y tuercas que hemos utilizado para el montaje de **SpiderBot** son:
