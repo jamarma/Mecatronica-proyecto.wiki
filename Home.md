@@ -12,6 +12,6 @@ Empezaremos desde lo más básico como puede ser el diseño de **croquis**, **pi
 
 ## Contenidos
 * **Diario de un Maker:** diario personal en el que se narra nuestra aventura completa desarrollando a SpiderBot.
-* **Diseño e impresión 3D:** documentación de todas las piezas 3D que contiene SpiderBot.
-* **Diseño hardware:** documentación de todos los componentes hardware que contiene SpiderBot.
+* **Diseño e impresión 3D:** documentación de todas las piezas 3D que contiene SpiderBot e información sobre su impresión.
+* **Diseño hardware:** documentación de todos los componentes hardware que contiene SpiderBot y proceso de montaje.
 * **Diseño sofware:** documentación de la arquitectura software completa y todo el prodecimiento llevado a cabo para programar a SpiderBot.
