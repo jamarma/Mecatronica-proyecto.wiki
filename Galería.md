@@ -1,1 +1,17 @@
-GALERÍA CON FOTOS DE SPIDERBOT
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/portada.png)
+
+## Galería
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/1.jpg)
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/2.jpg)
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/3.jpg)
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/4.jpg)
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/5.jpg)
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/6.jpg)
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/7.jpg)
