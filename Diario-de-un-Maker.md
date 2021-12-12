@@ -163,7 +163,7 @@ Un error que cometimos fue no calibrar los servos de las patas mientras las mont
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_7/mala-calibracion.jpg)
 
-## Capítulo 8. Sus primeros pasos
+## Capítulo 8. Progamando sus pasos
 
 La programación del movimiento de las patas la hacíamos a la par mientras montábamos la araña. Hemos de decir que programar un cuadrúpedo con una FPGA era muy difícil. Programar una pata no era tarea fácil y el hecho de incorporar nuevas hacía que la dificultad aumentara de manera exponencial. Era todo un reto. Finalmente terminábamos con un programa en Icestudio a primera vista poco depurable como el siguiente:
 
