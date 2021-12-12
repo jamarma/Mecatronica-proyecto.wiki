@@ -121,7 +121,7 @@ Gracias a su diseño, una vez que has **montado** todos los componentes descrito
 
 Llegados a este punto sólo quedaría **acoplar** el resultante de las **patas** a las **coxas** ya incrustadas en la base. O en caso de que se hayan montado las **patas** primero, puedes unirlas directamente a la base tal como se ve en el **despiece anterior** (pero con la **pata completa** en vez de sólo la **coxa**).
 
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/ara%C3%B1a_completa.png)
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/dise%C3%B1o_hardware/montaje_final.png)
 
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
