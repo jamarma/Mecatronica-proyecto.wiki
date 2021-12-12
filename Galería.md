@@ -1,6 +1,6 @@
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/portada.png)
 
-## Galería
+## Fotografías
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/1.jpg)
 
