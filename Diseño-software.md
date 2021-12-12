@@ -116,7 +116,7 @@ El funcionamiento es el siguiente:
   * Los 3 primeros bits corresponden a la duración (000 - redonda, 001 - blanca, 010 - negra, 011 - corchea)
   * Los 5 siguientes bits corresponden a la nota (00000 - silencio, 00001 - DO en Tercera, 11110 - FA en Quinta)
 * La **salida LEDS** está dedicada a representar en binario las notas sobre los leds de la FPGA
-* La **salida Speaker** devuelve el valor PWM de la nota actual. Esta salida la conectamos al pin donde se encuentra conectado nuestro zumbador (pin 13) para producir sonido.
+* La **salida Speaker** devuelve el valor en Hercios de la nota actual. Esta salida la conectamos al pin donde se encuentra conectado nuestro zumbador (pin 13) para producir sonido.
 
 Para nuestro robot hemos querido meter la Marcha Imperial de Star Wars. Queremos que la música suene cuando el usuario pulse el botón SW2 y deje de sonar cuando vuelva a darle. Para ello hemos usado un bloque "Counter" Binario de tal manera que siempre que reciba un 1 lógico, la salida del bloque va rotando entre 0 y 1 provocando el cese o reanudación del sonido. Posteriormente, hemos pasado la canción entera (del pentagrama) a binario (8 bits por nota).  
 El programa en Icestudio queda así:
