@@ -146,7 +146,7 @@ Y... ¡eso hicimos!. Lo montamos directamente en 3D y nos quedamos flipando con 
 
 ## Capítulo 7. Complentando el montaje de SpiderBot
 
-Las piezas impresas iban llegando, y poco a poco íbamos montando las 3 patas restantes y por último la base. Afortunadamente, la FPGA entraba perfectamente en el soporte que habíamos puesto en la base superior. Así que, ya teníamos todo para terminar su montaje.
+Las piezas impresas iban llegando, y poco a poco íbamos montando las 3 patas restantes y por último la base. Afortunadamente, la FPGA entraba perfectamente en el soporte que habíamos puesto en la base superior. Así que, ya teníamos todo para terminar su construcción. Tenemos que destacar que la cantidad de Servos que teníamos que conectar era impresionante. Para no perdernos durante el camino y tener controlado que servo estamos controlando y cual no, hicimos previamente un mapa de la araña con los motores enumerados. El mapa lo podréis ver en la sección [**Movimiento de patas**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software) de **_Diseño Software_**
 
 #### Montaje durante las clases de prácticas de Mecatrónica
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_7/montaje-clase.jpg)
@@ -159,7 +159,7 @@ Las piezas impresas iban llegando, y poco a poco íbamos montando las 3 patas re
 
 #### Problema de la calibración
 
-Un error que cometimos fue no calibrar los servos de las patas mientras las montábamos por lo que tuvimos en más de alguna ocasión la necesidad de desmontar las patas para realizar esta operación. La calibración como explicaremos en la sección [**Diseño Hardware**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-hardware#calibraci%C3%B3n) es importante porque nos permite igualar al mismo ángulo todos los rotores de los micro-servos. En la siguiente imagen veréis cómo nos quedaba la araña cuando estaba mal calibrada (OJO, no cometáis el mismo error):
+Un error que cometimos fue no calibrar los servos de las patas mientras las montábamos por lo que tuvimos en más de alguna ocasión la necesidad de desmontar las patas para realizar esta operación. La calibración como explicaremos la sección correspondiente de [**Diseño Hardware**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-hardware) es importante porque nos permite igualar al mismo ángulo todos los rotores de los micro-servos. En la siguiente imagen veréis cómo nos quedaba la araña cuando estaba mal calibrada (OJO, no cometáis el mismo error):
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_7/mala-calibracion.jpg)
 
