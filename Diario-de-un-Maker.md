@@ -146,7 +146,7 @@ Y... ¡eso hicimos!. Lo montamos directamente en 3D y nos quedamos flipando con 
 
 ## Capítulo 7. Complentando el montaje de SpiderBot
 
-Las piezas impresas iban llegando, y poco a poco íbamos montando las 3 patas restantes y por último la base. Afortunadamente, la FPGA entraba perfectamente en el soporte que habíamos puesto en la base superior. Así que, ya teníamos todo para terminar su construcción. Tenemos que destacar que la cantidad de Servos que teníamos que conectar era impresionante. Para no perdernos durante el camino y tener controlado que servo estamos controlando y cual no, hicimos previamente un mapa de la araña con los motores enumerados. El mapa lo podréis ver en la sección [**Movimiento de patas**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software) de **_Diseño Software_**
+Las piezas impresas iban llegando, y poco a poco íbamos montando las 3 patas restantes y por último la base. Afortunadamente, la FPGA entraba perfectamente en el soporte que habíamos puesto en la base superior. Así que, ya teníamos todo para terminar su construcción. Tenemos que destacar que la cantidad de Servos que teníamos que conectar era impresionante. Para no perdernos durante el camino y tener controlado que servo estábamos controlando y cual no, hicimos previamente un mapa de la araña con los motores enumerados. El mapa lo podréis ver en la sección [**Movimiento de patas**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software) de **_Diseño Software_**
 
 #### Montaje durante las clases de prácticas de Mecatrónica
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_7/montaje-clase.jpg)
@@ -165,7 +165,15 @@ Un error que cometimos fue no calibrar los servos de las patas mientras las mont
 
 ## Capítulo 8. Sus primeros pasos
 
-(TODO)
+La programación del movimiento de las patas la hacíamos a la par mientras montábamos la araña. Hemos de decir que programar un cuadrúpedo con una FPGA era muy difícil. Programar una pata no era tarea fácil y el hecho de incorporar nuevas hacía que la dificultad aumentara de manera exponencial. Era todo un reto. Finalmente terminábamos con un programa en Icestudio a primera vista poco depurable como el siguiente:
+
+![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/diario_de_un_maker/capitulo_8/moviendo-4-patas-icestudio.png)
+
+Asusta, pero veréis en [**Diseño Software**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-software) que se puede entender medianamente bien.
+
+Una vez programada las 4 patas, el momento de la verdad ya había llegado... Pero antes, damos por finalizado el Diario de un Maker, os animamos a seguir con la siguientes secciones para descubrir la verdad.
+
+Siguiente: [**Diseño e Impresión 3D**](https://github.com/jmrtzma/Mecatronica-proyecto/wiki/Dise%C3%B1o-e-Impresi%C3%B3n-3D)
 
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
