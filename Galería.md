@@ -15,3 +15,7 @@
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/6.jpg)
 
 ![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/GALERIA/7.jpg)
+
+## Autores
+* Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
+* Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
