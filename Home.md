@@ -1,7 +1,7 @@
 ![](https://github.com/jamarma/Mecatronica-proyecto/blob/main/wiki/HOME/portada.png)
 
 ## ¿Quiénes somos?
-Somos [**Javier Martinez**](https://github.com/jmrtzma) y [**Carlos Caminero**](https://github.com/Carlosalpha1), estudiantes de cuarto curso del Grado en **Ingeniería de Robótica Software** de la **Universidad Rey Juan Carlos**. Os damos la bienvenida a **SpiderBot**.
+Somos [**Javier Martinez**](https://github.com/jamarma) y [**Carlos Caminero**](https://github.com/Carlosalpha1), estudiantes de cuarto curso del Grado en **Ingeniería de Robótica Software** de la **Universidad Rey Juan Carlos**. Os damos la bienvenida a **SpiderBot**.
 
 ## Información
 **SpiderBot** es un proyecto que consiste en desarrollar un robot **educativo** con forma de **araña** creado con la finalidad de transmitir el conocimiento de creación y diseño de manera totalmente libre desde la perspectiva de 2 estudiantes de Grado.
