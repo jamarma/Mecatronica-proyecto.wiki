@@ -127,4 +127,4 @@ Llegados a este punto sólo quedaría **acoplar** el resultante de las **patas**
 
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
-* Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
+* Javier Martínez ([jmrtzma](https://github.com/jamarma))
