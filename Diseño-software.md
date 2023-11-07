@@ -144,4 +144,4 @@ Esta es la primera versión de SPIDER-BOT, nuestra primera toma de contacto con 
 
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
-* Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
+* Javier Martínez ([jmrtzma](https://github.com/jamarma))
