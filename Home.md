@@ -1,4 +1,4 @@
-![](https://github.com/jmrtzma/Mecatronica-proyecto/blob/main/wiki/HOME/portada.png)
+![](https://github.com/jamarma/Mecatronica-proyecto/blob/main/wiki/HOME/portada.png)
 
 ## ¿Quiénes somos?
 Somos [**Javier Martinez**](https://github.com/jmrtzma) y [**Carlos Caminero**](https://github.com/Carlosalpha1), estudiantes de cuarto curso del Grado en **Ingeniería de Robótica Software** de la **Universidad Rey Juan Carlos**. Os damos la bienvenida a **SpiderBot**.
