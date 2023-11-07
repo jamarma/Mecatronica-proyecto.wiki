@@ -18,4 +18,4 @@
 
 ## Autores
 * Carlos Caminero ([Carlosalpha1](https://github.com/Carlosalpha1))
-* Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
+* Javier Martínez ([jmrtzma](https://github.com/jamarma))
